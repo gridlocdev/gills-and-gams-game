@@ -28,7 +28,7 @@ while [[ $# -gt 0 ]]; do
 done
 
 VERSION="${APP_VERSION:-$(sed -n 's:.*<Version>\(.*\)</Version>.*:\1:p' "$PROJECT" | head -1)}"
-VERSION="${VERSION:-0.1.0}"
+VERSION="${VERSION:-1.0.0}"
 BUILD_DIR="build/linux"
 STAGE="$BUILD_DIR/$PKG_NAME"
 TARBALL="$OUT/$PKG_NAME-$VERSION-$RID.tar.gz"

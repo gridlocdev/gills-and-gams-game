@@ -32,7 +32,7 @@ done
 [[ "$ARCH" =~ ^(arm64|x64|universal)$ ]] || { echo "--arch must be arm64, x64 or universal" >&2; exit 1; }
 
 VERSION="${APP_VERSION:-$(sed -n 's:.*<Version>\(.*\)</Version>.*:\1:p' "$PROJECT" | head -1)}"
-VERSION="${VERSION:-0.1.0}"
+VERSION="${VERSION:-1.0.0}"
 BUILD_DIR="build/mac"
 
 publish() {
